@@ -1,13 +1,13 @@
 Welcome to the CS-100 project wiki!
 
-This project was completed by Group 17 of CS 100 (Introductory CompSci course @ LUMS) as part of the CS 100 project , which included the following people:
+This project was completed by Group 17 of CS 100 (Introductory CompSci course @ LUMS) as part of the CS 100 project, which included the following people:
 
 
-Hamza Sherjeel
+Hamza Sherjeel,
 Hassan Ilyas
 
 
-Things we learnt in this CS 100 project:
+Things that we used and learnt in this CS 100 project:
 1. the new data structure graph 
 i) Adjacency matrix
 ii) nodes and vertices 
