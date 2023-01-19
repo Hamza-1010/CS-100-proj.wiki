@@ -7,7 +7,7 @@ Hamza Sherjeel,
 Hassan Ilyas
 
 
-Things that we used and learnt in this CS 100 project:
+**# Things that we used and learnt in this CS 100 project:**
 1. the new data structure graph 
 i) Adjacency matrix
 ii) nodes and vertices 
@@ -25,5 +25,5 @@ what we can add (although the project is already very complex for CS 100 level):
 
 **# Project Progress:**
 
-Things in progress: Print the shortest path correctly using memorization and dynamic programming 
-What has been completed: Displaying the pixel map and outputting the minimum cost of going from one node to the other 
+1. Things in progress: Print the shortest path correctly using memorization and dynamic programming 
+2.What has been completed: Displaying the pixel map and outputting the minimum cost of going from one node to the other 
