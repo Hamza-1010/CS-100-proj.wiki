@@ -17,7 +17,8 @@ i) how to traverse a graph to find the shortest route between two nodes
 i) how to create a text file with a user-defined name
 4. Text animations without using a graphics library  
 5. map generation without using a graphics library 
-what we can add (although the project is already very complex for CS 100 level):
+
+**# Possible features that we can add** (although the project is already very complex for CS 100 level):
 1) use A* algo that adds heuristic values to the cost 
 2) randomize the weights of the vertices to simulate real-time traffic
 3) use a GUI instead of a cli
