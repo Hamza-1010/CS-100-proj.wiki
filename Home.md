@@ -1,6 +1,6 @@
 Welcome to the CS-100 project wiki!
 
-This project was completed by Group 17 as part of the CS 100 project (Introductory CompSci course @ LUMS), which included the following people:
+This project was completed by Group 17 of CS 100 (Introductory CompSci course @ LUMS) as part of the CS 100 project , which included the following people:
 
 
 Hamza Sherjeel
